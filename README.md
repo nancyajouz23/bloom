@@ -1,5 +1,7 @@
 # Bloom 🌷 — a little space to grow
 
+**Live:** https://nancyajouz23.github.io/bloom/ — on iPhone open it in Safari, tap Share → Add to Home Screen.
+
 A private, installable life-management web app: today dashboard, planner, prayer times & Hijri
 calendar, focus room, habits & routines, goals, journal, progress insights, wellbeing,
 time tracking, wardrobe & outfit planner, notes and important dates. English + Arabic (RTL),
